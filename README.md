@@ -55,7 +55,15 @@ Both studies take an empirical, audit-based approach: they analyze observable in
 ├── README.md
 ├── Processual Symbolic Memory in Human-LLM Interaction.pdf
 └── From Symbolic Continuity to Constructed Workspaces.pdf
+```
 
+---
+
+## Citation
+
+If referencing these manuscripts:
+
+```bibtex
 @misc{klein2026garden,
   author = {Klein, Caroline},
   title  = {Processual Symbolic Memory in Human-LLM Interaction: A Case Study of the Garden Corpus},
@@ -69,3 +77,4 @@ Both studies take an empirical, audit-based approach: they analyze observable in
   year   = {2026},
   note   = {Independent Research Manuscript}
 }
+```
